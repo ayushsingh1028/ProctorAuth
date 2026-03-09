@@ -1,0 +1,19 @@
+# Node
+frontend/node_modules/
+
+# React build
+frontend/dist/
+frontend/build/
+
+# Java / Spring Boot
+backend/target/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env
